@@ -29,7 +29,7 @@ These are spec work. I am not affiliated with these brands and have not seen the
 - Three combinations carry 89%: new AG1 Pro with creatine to existing fans (48%, mostly creator partnership video, proof is a list of ingredients and doses); Energy+ with caffeine and Lewis Hamilton (26%); free gift or discount on the first subscription (15%).
 - Most repeated copy (13 of 27), phrase by phrase: "Sold out after launch." (scarcity), "It's back (for now)." (urgency), then a launch with creatine (what it has, not why it works). Another ad leans on "four clinical trials" (borrowed authority).
 - Eight-point check and facts list: see appendix.
-- Empty angle: none in this sample mention cost per serving of the powder, cancelling, or doubt. Price is only handled with gifts and one 25% discount.
+- Empty angle: none in this sample shows how to cancel or speaks to doubt. Cost per serving appears in 2 of 27 ($1.63, a 50-ingredient formula); otherwise price is handled with gifts and one 25% discount.
 
 **Core avatar (one desire).** Wants to spend money on their health and not regret it.
 **Sub-avatar.** 25-40, has seen AG1 in many creator ads, keeps saying "too expensive", has never bought, afraid of subscription traps.
@@ -116,7 +116,7 @@ Facts behind every number: appendix, AG1 facts list.
 | "I am not necessarily convinced it is worth the price and subscription" | Healthline tester |
 | "They set you up on an automatic order refill without you requesting it" | Trustpilot reviewer (1 star) |
 | Free AG1 Pro x YETI Shaker with the first subscription order | AG1 ad copy, Ad Library ID 1025243166562391 |
-| No tagged AG1 ad addresses powder price or cancelling | My Ad Library tags, 2026-12-10 |
+| No tagged AG1 ad addresses cancelling; 2 of 27 state $1.63/serving (50-ingredient formula) | My Ad Library tags, 2026-12-10 |
 | Pause or cancel steps in the account | Not verified. Creator records the real flow before filming |
 
 ## Appendix: ad tagging
